@@ -1,79 +1,107 @@
 <div align="center">
+  
+  <!-- 1. AMBIENT / CINEMATIC HEADER GIF -->
+  <img src="https://cdn.dribbble.com/users/32512/screenshots/5283433/media/4c760252119934e64f78317769cb6a88.gif" width="100%" alt="Ambient Mathematical Nodes" style="border-radius: 8px;">
 
-<img src="./assets/terminal-bio.svg" width="100%" alt="Terminal profile of Trombokendu Chakraborty: ML researcher and systems builder, with a rotating ASCII brain">
+  <br><br>
 
-# Trombokendu Chakraborty
+  <h1 style="font-family: 'Georgia', serif; font-weight: 400;">TROMBOKENDU CHAKRABORTY</h1>
+  <p><strong>Architecting Multi-threaded Systems & Quantitative Logic</strong></p>
+  <p><em>B.E. Computer Science & Engineering | B.S. Data Science & Applications</em></p>
 
-*Machine learning research · Systems · Quantitative methods*
+  <br>
 
-[Email](mailto:trombokendu@gmail.com) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/trombokendu-chakraborty) &nbsp;|&nbsp; [Medium](https://medium.com/@trombokendu)
+  > *"There is a certain quiet that settles over a system when the mathematics finally converge. I do not build to add noise to the ecosystem; I engineer to find the underlying rhythm between raw physical friction and algorithmic elegance."*
+  
+  <br>
+  
+  <a href="mailto:trombokendu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/trombokendu-chakraborty"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium Blog" /></a>
 
 </div>
 
-## Abstract
+---
 
-I am a dual-degree undergraduate (BS Data Science and Applications, IIT Madras; BE Computer Science and Engineering, Chandigarh University; both expected 2029). Markets, optimisers and machines interest me for one reason: each punishes a comfortable assumption. I write predictions down before I look, and I keep measured results apart from simulated ones.
+### ▱ THE ARCHITECT'S MANIFESTO
 
-## Method
+I operate at the intersection of deep theoretical rigor and physical computation. Navigating a dual-architectural foundation in Computer Science and Data Science, my focus is deliberately trained on the microsecond-level friction of high-frequency architecture and the structural beauty of system design. 
 
-```mermaid
-flowchart LR
-    A[Question] --> B[Preregister the prediction] --> C[Build from first principles] --> D[Try to break it] --> E[Report, including cannot tell]
-    D -->|it broke| B
-```
+I bypass conventional retrieval pipelines to focus strictly on the mathematical and theoretical cores of multi-threading in neural network optimization. To me, deep tech is not about API calls—it is about understanding how seemingly disparate structures speak to each other.
 
-## Selected work
+---
 
-### I. [quant-gauntlet](https://github.com/TrombokenduShiv/quant-gauntlet): what is predictable in crypto markets?
-At a 20-day horizon, past variance ranks future variance far better than past return ranks future return (rank correlation 0.544 against 0.015; 95% interval of the gap 0.447 to 0.610; Binance spot, 2020 to 2024). At 5 days the verdict is *cannot tell*. Rules were [fixed before results](https://github.com/TrombokenduShiv/quant-gauntlet/blob/HEAD/PREREG.md). The shuffle floor test is still to be run.
-<br><sub>Python, Polars</sub>
+### ▱ THE TECHNICAL ARSENAL
 
-### II. [Vyuha](https://github.com/TrombokenduShiv/Vyuha): on-device defence against coerced payments
-A 954-parameter mixture of experts running in Kotlin, paired with a temporal heterogeneous graph transformer. Local decision path: 0.36 ms p50 and 1.09 ms p95 on a desktop CPU. All models are trained and measured on synthetic data. Team of four.
-<br><sub>PyTorch, ONNX, Kotlin</sub>
+*   **I'm currently working on** &nbsp; <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="Machine Learning" />
+*   **I architect systems using** &nbsp; <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Neo4j-018bff?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 
-### III. [Mnemos](https://github.com/TrombokenduShiv/mnemos): semantic search with zero dependencies
-A hand-built BPE tokenizer, PPMI/SVD embeddings, SimHash retrieval and crash-safe WAL + SSTable storage, using only the Go standard library. Fully offline. Built for a 72-hour hackathon.
-<br><sub>Go</sub>
-
-### IV. [Brutus Voice Digital Twin](https://github.com/TrombokenduShiv/Brutus-Voice-Digital-Twin): speech that fails closed
-A provider-agnostic synthesis pipeline that refuses to speak when voice identity cannot be guaranteed, with training stages for LoRA speaker adaptation and streaming distillation.
-<br><sub>PyTorch, TTS</sub>
-
-### V. [Chronos Ledger](https://github.com/TrombokenduShiv/Not-So-Expense-Tracker-in-Java): tamper-evident event sourcing
-A SHA-256 hash-chained, append-only ledger with seeded Monte Carlo forecasting. Coursework case study, team of three.
-<br><sub>Java 21, SQLite</sub>
-
-## Manuscripts (co-authored, unpublished)
-
-1. **Hardware-Aware Bregman Descent.** Device topology built into optimiser geometry through Schatten-p norms and a graph Laplacian. Theory stage.
-2. **Lock-Free, NUMA-Aware Neural Network Inference.** A review tracing CPU latency to false sharing, coherence traffic and remote memory access.
-
-## Open questions I am working on
-
-- How much optimiser memory actually does useful work?
-- How early can a model tell that the rules changed, and not merely the weather?
-
-## Experience and honours
-
-| | |
-|---|---|
-| ML Research Intern, stealth startup | Sep 2025 to Feb 2026. Architected a 21-level multi-agent hierarchy |
-| Software Development Intern, SMG Electric Scooters | Dec 2025 to Jan 2026. Batch runs from hours to seconds |
-| Hackathons | Top 10 of 1,500 (Build for Bharat); Top 30 of 5,000 teams (Zinnovatio 3.0); Top 15 (ByteBuilt) |
-| Community | GDG Cloud Lead; Joint Secretary, IEEE Photonics Society and C Square |
-
-## Instruments
-
-Python · C++ · Go · Java · Kotlin · SQL · PyTorch · ONNX · Polars · FastAPI · Django · Docker
+<br>
 
 <div align="center">
+  <!-- 2. PLACE YOUR TERMINAL SVG HERE -->
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal View">
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./output/github-contribution-grid-snake-dark.svg">
-  <img src="./output/github-contribution-grid-snake.svg" alt="Contribution graph animation">
-</picture>
+---
 
-*If you can find the flaw in any result above, I would like to hear from you.*
+### ▱ THE ALGORITHMIC CANVAS: Deep Tech & Systems
 
+<details>
+<summary><strong> ✦ Spatial-Temporal Industrial Intelligence </strong> <em>(Graph Neural Networks & Predictive Heuristics)</em></summary>
+
+> Engineered a living organizational memory that treats physical plants not as disjointed text, but as a continuous, temporally-indexed graph.
+
+*   Architected an ingestion cortex utilizing transformer-based approaches to simultaneously extract objects and their interconnections from unstructured engineering diagrams, forming a pure topological graph.
+*   Replaced flat vector search with specialized graph experts (Entity, Causal, Flow) to navigate rigid proprietary structures and causal dependencies.
+*   Engineered a Spatial-Temporal Graph Neural Network (ST-GNN) that computes real-time risk scores by fusing temporal event sequences with graph structures to predict cascading equipment failures.
+
+</details>
+
+<details>
+<summary><strong> ✦ Geo-Fenced Cryptographic Substrates </strong> <em>(Zero-Trust Hardware Validation)</em></summary>
+
+> Bridged the gap between digital control and physical security by forcing software-based delivery commands to survive the uncompromising reality of raw logic gates.
+
+*   Architected a cloud-governed locking system that continuously monitors real-time geospatial boundaries before authorizing access.
+*   Bypassed traditional software vulnerabilities by enforcing zero-trust, hardware-level validation—utilizing interconnected digital logic circuits (XOR/NOR gates) and shift registers to physically validate dynamically generated authentication signals.
+*   Integrated strict hardware lockouts to silently absorb and neutralize physical brute-force anomalies.
+
+</details>
+
+<details>
+<summary><strong> ✦ Decentralized Edge Heuristics </strong> <em>(Offline-First PWA Ecosystems)</em></summary>
+
+> Engineered a zero-cost, serverless architecture designed to thrive in environments with volatile connectivity and extreme latency constraints.
+
+*   Constructed a progressive edge-computed platform relying on decentralized state management, allowing infinite offline write capabilities via background syncing and Last-Write-Wins (LWW) conflict resolution.
+*   Pushed complex logic to the edge, developing abstract syntax tree (AST) parsers that execute heavily constrained math functions dynamically within secure sandbox environments.
+*   Implemented WebRTC and optical air-gapping protocols for zero-network peer-to-peer data syncing, ensuring absolute data immutability and survival across disconnected nodes.
+
+</details>
+
+---
+
+### ▱ THE STOCHASTIC PULSE: Market Microstructure & Quant Logic
+
+<details>
+<summary><strong> ✦ Markovian Regime Evaluators </strong> <em>(Probabilistic Market Modeling)</em></summary>
+
+> Financial markets are essentially a continuous, highly volatile conversation between mathematical probability and human sentiment. This is an exercise in listening to the noise.
+
+*   Engineered a regime-switching framework to simulate and evaluate $5,000+$ discrete forward-paths, capturing the socio-behavioral drivers of highly non-stationary market conditions.
+*   Constructed an automated continuous-learning loop that silently invalidates decaying logic and reallocates capital constraints to highest-probability predictive paths.
+*   Successfully captured non-linear dynamics to outmaneuver standard baselines, validating performance through autoregressive simulation engines.
+
+</details>
+
+---
+
+<div align="center">
+  <br>
+  <em>Let the work speak. Let the math converge. Let the system scale.</em>
+  <br><br>
+  
+  <!-- 3. GITHUB SNAKE GIF -->
+  <img src="https://raw.githubusercontent.com/aditya060806/aditya060806/output/github-contribution-grid-snake-dark.svg" width="80%" alt="Contribution Graph" style="opacity: 0.8;">
 </div>
